@@ -1,8 +1,13 @@
 import React from 'react'
+import AiToolsList from './components/AiToolsList'
+import UsersAdsList from './components/UsersAdsList'
 
 function Dashboard() {
     return (
-        <div>Dashboard</div>
+        <div>
+            <AiToolsList />
+            <UsersAdsList/>
+        </div>
     )
 }
 
